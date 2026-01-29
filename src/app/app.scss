@@ -1,0 +1,86 @@
+.game-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: sans-serif;
+  margin-top: 2rem;
+}
+
+h1 {
+  margin-bottom: 1rem;
+}
+
+.status-bar {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+.status {
+  font-weight: bold;
+}
+
+.winner {
+  color: green;
+  font-size: 1.5rem;
+}
+
+.draw {
+  color: orange;
+  font-size: 1.5rem;
+}
+
+.player-x {
+  color: red;
+}
+
+.player-o {
+  color: blue;
+}
+
+.reset-btn {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  &:hover {
+    background-color: #e0e0e0;
+  }
+}
+
+.board {
+  display: grid;
+  gap: 1px;
+  background-color: #ccc;
+  padding: 1px;
+  border: 1px solid #ccc;
+}
+
+.cell {
+  background-color: white;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  user-select: none;
+
+  &:hover {
+    background-color: #f9f9f9;
+  }
+
+  &.x {
+    color: red;
+  }
+
+  &.o {
+    color: blue;
+  }
+}
